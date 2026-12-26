@@ -1,51 +1,54 @@
-# Análise de Preços da Gasolina no Brasil (2004–2021)
+# Análise dos Preços da Gasolina no Brasil (2004–2021)
 
-##  Descrição do Projeto
-Este projeto tem como objetivo analisar a evolução dos preços da gasolina comum no Brasil ao longo dos anos, utilizando dados públicos. A análise busca identificar padrões temporais, diferenças regionais e comportamentos atípicos nos preços de revenda.
-O projeto foi desenvolvido com foco em **análise exploratória de dados (EDA)**, utilizando Python e Pandas, simulando um cenário real de análise para tomada de decisão.
+## Objetivo
 
-## Fonte dos Dados
-Os dados utilizados neste projeto foram obtidos a partir de um conjunto de dados público amplamente utilizado em estudos e exercícios de análise de dados sobre preços de combustíveis no Brasil.
-O dataset contém informações agregadas de preços médios de revenda por estado, região e período, sendo utilizado exclusivamente para fins educacionais e de portfólio.
-Após o carregamento, os conjuntos foram tratados e unificados em um único DataFrame para facilitar as análises.
+Este projeto tem como objetivo analisar a evolução dos preços da gasolina comum no Brasil entre 2004 e 2021, utilizando Python e Pandas para explorar os dados, identificar tendências e comparar diferenças entre períodos e regiões.
 
-## Tecnologias Utilizadas
-- Python  
-- Pandas   
-- Jupyter Notebook (Google Colab)
+## Tecnologias utilizadas
 
-##  Etapas da Análise
-- Carregamento e unificação dos datasets
-- Conversão de colunas de data para o formato datetime
-- Limpeza e padronização dos dados
-- Cálculo de médias, variações percentuais e comparações históricas
-- Análises temporais (mensais e anuais)
-- Comparações regionais e estaduais
-- Identificação de meses com comportamento atípico de preços
+- Python
+- Pandas
+- Matplotlib
+- Google Colab
+- Jupyter Notebook
 
-## Perguntas Respondidas
-Algumas das perguntas exploradas no projeto:
+## Etapas da análise
 
-- Qual foi o preço médio da gasolina em determinados meses e anos?
-- Esse valor estava acima ou abaixo da média anual?
-- O comportamento de um mês específico foi atípico em relação ao histórico?
-- Como o preço médio de São Paulo se compara ao Sudeste?
-- Existem diferenças significativas entre estados da mesma região?
-- Como a variação percentual dos preços evoluiu ao longo dos anos?
+1. Importação e organização dos dados.
+2. Limpeza e tratamento das informações.
+3. Conversão e manipulação de datas.
+4. Análise da evolução dos preços ao longo dos anos.
+5. Comparação dos preços entre estados e regiões.
+6. Criação de visualizações para facilitar a interpretação dos resultados.
 
-## Principais Insights
-- Os preços da gasolina apresentam variações consistentes ao longo dos anos, com tendências de alta mais acentuadas do que as quedas.
-- São Paulo frequentemente apresenta preços abaixo da média da região Sudeste, indicando maior competitividade.
-- Diferenças de poucos centavos entre estados representam variações percentuais relevantes no contexto histórico.
-- Alguns meses, apesar de variações pontuais, não podem ser considerados atípicos quando analisados dentro de um histórico mais amplo.
+## Principais análises
 
-## Limitações
-- A análise é baseada em preços médios, não considerando variações individuais por posto.
-- Não foram considerados fatores externos como política de preços, inflação ou eventos econômicos.
+- Evolução histórica dos preços da gasolina.
+- Comparação dos preços médios entre estados.
+- Diferenças regionais nos valores praticados.
+- Identificação de períodos com maiores e menores preços.
 
-## Conclusão
-O projeto demonstra como dados públicos podem ser utilizados para extrair insights relevantes sobre o comportamento de preços no Brasil. A abordagem aplicada gerou exelentes aprendizados sobre o uso da ferramenta pandas e analises baseadas nos resultados.
+## Principais aprendizados
+
+Durante o desenvolvimento, foram praticados conceitos importantes de análise de dados, como:
+
+- Manipulação de DataFrames com Pandas.
+- Filtragem e agrupamento de dados.
+- Tratamento de valores ausentes ou inválidos.
+- Manipulação de datas.
+- Cálculo de estatísticas descritivas.
+- Construção e interpretação de gráficos.
+
+## Tecnologias e habilidades demonstradas
+
+O projeto demonstra a aplicação de Python e Pandas em um problema real de análise exploratória de dados, desde a preparação da base até a interpretação dos resultados.
+
+## Como executar
+
+O notebook pode ser aberto no Google Colab ou em um ambiente Jupyter.
+
+Para executá-lo, é necessário disponibilizar os arquivos CSV utilizados na análise.
 
 ## Autor
-Carlos Fernando Gomes de Pontes,
+[GitHub](https://github.com/fernandopontes398)
 Projeto desenvolvido para fins de estudo e portfólio em Ciência de Dados.
